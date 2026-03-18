@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "244165473214",
+    "project_id": "shopsphere-3174d",
+    "storage_bucket": "shopsphere-3174d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244165473214:android:fda1d243455cc2881f7fef",
+        "android_client_info": {
+          "package_name": "com.example.shopsphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRi44fZC87n6KQ8eb8NpYk2L2agOUDoyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

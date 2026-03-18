@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "445475788544",
+    "project_id": "quickshopecommerce-4238f",
+    "storage_bucket": "quickshopecommerce-4238f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445475788544:android:ac14fa94d6c39cec25c5e5",
+        "android_client_info": {
+          "package_name": "com.quickshop.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3cb0rUOMSno4Zs3CXscokoxUSj55K_bY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445475788544:android:9ef121e4c1567e6325c5e5",
+        "android_client_info": {
+          "package_name": "com.shopsphere.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3cb0rUOMSno4Zs3CXscokoxUSj55K_bY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
